@@ -1,0 +1,10 @@
+[
+  {
+    "modid": "fvloottracker",
+    "name": "FreakyVille Loot Tracker",
+    "description": "Client-side pickup event bridge for the FreakyVille Loot Tracker desktop app.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "clientSideOnly": true
+  }
+]
